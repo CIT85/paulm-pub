@@ -275,6 +275,99 @@ h3 {
     border-radius: 0.25rem;
 }
 
+/* Band Biography Page */
+.bio-card {
+    background-color: #0E1B2E;
+    color: #BAC6CD;
+    border: 0.3125rem solid #1E4CA6;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    margin-block-end: 2rem;
+}
+
+.bio-grid {
+    display: grid;
+    gap: 1.5rem;
+    align-items: start;
+
+    @media (width > 760px) {
+        grid-template-columns: minmax(220px, 280px) 1fr;
+    }
+}
+
+.bio-portrait img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    margin-block-end: 0.5rem;
+}
+
+.bio-details h2 {
+    color: #ffffff;
+    margin-block-start: 0;
+}
+
+.bio-details h3 {
+    color: #BAC6CD;
+    text-align: left;
+    margin-block: 1rem 0.25rem;
+}
+
+.bio-details p {
+    margin-block: 0.25rem 0.75rem;
+}
+
+/* Live at Pompeii Page */
+.pompeii-hero-card,
+.info-panel,
+.pompeii-video-box {
+    background-color: #0E1B2E;
+    color: #BAC6CD;
+    border: 0.3125rem solid #1E4CA6;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    margin-block-end: 2rem;
+}
+
+.pompeii-hero-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    margin-block-end: 0.5rem;
+}
+
+.pompeii-hero-card p {
+    margin-block-start: 1rem;
+}
+
+.info-panel h2,
+.pompeii-video-box h2 {
+    color: #ffffff;
+    margin-block-start: 0;
+}
+
+.track-list {
+    padding-inline-start: 1.5rem;
+    margin-block: 0.75rem;
+}
+
+.track-list li {
+    margin-block-end: 0.4rem;
+}
+
+.panel-note {
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-block-start: 1rem;
+}
+
+.video-actions {
+    margin-block-start: 1rem;
+    text-align: center;
+}
+
 /* Final W3C Validation Check: Passed 11/11/2026 */
 /* Diddn't realize I had already done this assignment on the 11th. I missunderstood the attendence assignment and thought this was part of it. */
 /* I reviewed the assignment and content */
