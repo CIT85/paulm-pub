@@ -1,0 +1,280 @@
+* {
+    box-sizing: border-box;
+}
+
+img,
+figure {
+    max-inline-size: 100%;
+    display: block;
+}
+
+body {
+    font-family: 'Arnold Bocklin', 'Bocklins Universe', 'Cooper Black', sans-serif;
+    /* padding: 1.25rem; */
+    background-color: #BAC6CD;
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: #0E1B2E;
+    /* border: 2px solid red; */
+    margin: 0;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    line-height: 1.1;
+    margin-block-end: 1.25rem;
+
+    @media (width > 700px) {
+        font-size: 5rem;
+    }
+}
+
+h2 {
+    line-height: 1.1;
+    font-size: 1.5rem;
+
+    @media (width > 700px) {
+        font-size: 3rem;
+    }
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+a {
+    color: #1E4CA6;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #0E1B2E;
+    /* background-color: yellow; */
+}
+
+a:focus {
+    color: #0E1B2E;
+    /* background-color: yellow; */
+}
+
+li::marker {
+    content: "⭐ ";
+    font-size: 1rem;
+}
+
+figure {
+    text-align: center;
+    margin: 0;
+}
+
+figcaption {
+    font-size: 0.9rem;
+}
+
+section {
+    margin-block: 1.25rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    /* gap: 20px; */
+    background-color: #0E1B2E;
+    color: #ffffff;
+    text-align: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+header img {
+    border-radius: 0.9375rem;
+}
+
+.wrapper {
+    max-inline-size: 1100px;
+    margin-inline: auto;
+}
+
+.primary-navigation ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.primary-navigation li {
+    list-style: none;
+}
+
+.primary-navigation li::marker {
+    content: none;
+}
+
+.primary-navigation a {
+    color: #1E4CA6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.primary-navigation a:hover,
+.primary-navigation a:focus-visible {
+    color: #BAC6CD;
+}
+
+.two-column-layout{
+    display: grid;
+    gap: 20px;
+
+    @media (width > 700px) {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.hero-section {
+    background-image: linear-gradient(rgba(14, 27, 46, .5), rgba(30, 76, 166, .5)), url('../images/pink-mosaic.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    min-height: 50vh;
+    padding: 20rem;
+}
+
+.hero-section h2 {
+    font-size: 2rem;
+    color: #BAC6CD;
+    text-align: center;
+}
+
+.album-caption {
+    color: #BAC6CD;
+}
+
+.site-footer {
+    background-color: #0E1B2E;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.25rem;
+}
+
+.nav-link,
+.footer-link {
+    text-decoration: none;
+    color: #1E4CA6;
+}
+
+.nav-link:hover,
+.footer-link:hover {
+    color: #BAC6CD;
+}
+
+.album-grid h2,
+h3 {
+    font-size: 2rem;
+    color: #0E1B2E;
+    text-align: center;
+}
+
+.album-card {
+    display: inline-block;
+    vertical-align: top;
+    width: min(100% - 2rem, 20rem);
+    min-height: 31rem;
+    margin: 0.625rem;
+    background-image: url('../images/album-tile.webp');
+    border: 0.3125rem solid #1E4CA6;
+    border-radius: 0.9375rem;
+    padding: 2rem;
+}
+
+.album-grid .album-card h2 {
+    font-size: 1.5rem;
+    color: #BAC6CD;
+    text-align: center;
+}
+
+.album-card p {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #BAC6CD;
+    margin: 0;
+    text-align: center;
+}
+
+.album-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    /* border-radius: 0.625rem; */
+    margin-block-end: 1rem;
+}
+
+.album-card figcaption {
+    font-size: 0.9rem;
+    color: #BAC6CD;
+    text-align: center;
+}
+
+.cta-box {
+    max-width: 40.625rem;
+    margin-block: 2rem;
+    margin-inline: auto;
+    background-color: #1E4CA6;
+    padding: 1.875rem;
+    text-align: center;
+    border: 0.3125rem solid #0E1B2E;
+    border-radius: 1.25rem;
+}
+
+.cta-button {
+    background-color: #BAC6CD;
+    color: #0E1B2E;
+    text-decoration: none;
+    padding-block: 0.625rem;
+    padding-inline: 1.25rem;
+    border-radius: 0.625rem;
+    font-size: 1.25rem;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: #0E1B2E;
+    color: #ffffff;
+}
+
+.swatch {
+    height: 9.375rem;
+    width: 100%;
+    margin-block-end: 1.25rem;
+    padding: 1.25rem;
+    border: 0.625rem solid black;
+    border-radius: 1.25rem;
+    color: #ffffff;
+}
+
+.primary {
+    background-color: #0E1B2E;
+}
+
+.accent {
+    background-color: #1E4CA6;
+}
+
+.text {
+    background-color: #BAC6CD;
+    color: black;
+}
+
+.text-highlight {
+    background-color: #1E4CA6;
+    color: #ffffff;
+    padding-inline: 0.25rem;
+    border-radius: 0.25rem;
+}
+
+/* Final W3C Validation Check: Passed 11/11/2026 */
+/* Diddn't realize I had already done this assignment on the 11th. I missunderstood the attendence assignment and thought this was part of it. */
+/* I reviewed the assignment and content */
