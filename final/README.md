@@ -97,3 +97,9 @@ I am looking at ```.album-grid .album-card h2{}```, I looked in devtools and its
 1. The reason to put the breakpoint at 700px is to serve the content onto mobile platforms. Typically the viewport on mobile platforms starts around 700px. This allows us to control how our content looks on mobile vs desktop browsers.
 2. Removing the default margins from the ```<ul>``` allows the image and the list in the flex to line up better. Setting the margin and padding to 0 allows the content to use up the space that is added to the list by default.
 3. Using the nested media query inside specific selectors allows the effect to happen on that specific selector only. If it was simply added to the CSS it would be a global behavior and apply to all things.
+
+# w9 - Finale: The "Full Site" Showcase
+
+## Week 9 Sub Pages:
+
+I am making two new pages. The first is a band biography page that will highlight the band members along with some interesting facts. The next page will be a summary of an interesting concert where they performed without an audiance. These pages will expand the content of the original pages and flesh out more of the content.
