@@ -93,7 +93,7 @@ header img {
 }
 
 .wrapper {
-    max-inline-size: 1100px;
+    max-inline-size: 1400px;
     margin-inline: auto;
 }
 
@@ -130,6 +130,20 @@ header img {
 
     @media (width > 700px) {
         grid-template-columns: 1fr 1fr;
+    }
+}
+
+.three-column-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+
+    @media (width > 680px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (width > 980px) {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
