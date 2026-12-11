@@ -71,6 +71,10 @@ figure {
 
 figcaption {
     font-size: 0.9rem;
+    font-style: italic;
+    border-top: 1px solid rgba(186, 198, 205, 0.25);
+    padding-top: 0.5rem;
+    margin-top: 0.5rem;
 }
 
 section {
